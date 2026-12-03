@@ -4,74 +4,180 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080d18">
-  <meta name="description" content="Coltify AI — your browser-based AI workspace.">
-  <meta property="og:title" content="Coltify AI — AI workspace">
-  <meta property="og:description" content="A focused AI chat workspace for your browser.">
+  <meta name="description" content="Meet Coltify AI — a helpful AI assistant designed to work alongside your browser.">
+  <meta property="og:title" content="Coltify AI — Your browser, upgraded">
+  <meta property="og:description" content="Helpful AI assistance, right where you browse.">
+  <meta property="og:type" content="website">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <title>Coltify AI — AI workspace</title>
+  <title>Coltify AI — Your browser, upgraded</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="app-body">
-  <div class="app-shell">
-    <aside class="sidebar" id="sidebar">
-      <div class="sidebar-top">
-        <a class="brand" href="index.html" aria-label="Coltify AI"><span class="brand-mark">C</span><span>COLTIFY<span class="brand-ai"> AI</span></span></a>
-        <button class="icon-button mobile-close" id="closeSidebar" aria-label="Close sidebar">×</button>
-      </div>
-      <button class="new-chat" id="newChat"><span>＋</span> New chat</button>
-      <div class="history-label">YOUR CHATS</div>
-      <div class="chat-history" id="chatHistory" aria-live="polite"></div>
-      <div class="sidebar-bottom">
-        <button class="sidebar-link" id="settingsButton"><span>⚙</span> Settings</button>
-        <div class="profile"><div class="profile-avatar">C</div><div><strong>Coltify AI</strong><small>Personal workspace</small></div><span class="profile-dots">•••</span></div>
-      </div>
-    </aside>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
 
-    <main class="main-panel">
-      <header class="app-header">
-        <button class="icon-button mobile-menu" id="openSidebar" aria-label="Open sidebar">☰</button>
-        <div class="header-title"><span class="status-dot"></span><span>Coltify AI</span><span class="header-tag">WORKSPACE</span></div>
-        <button class="header-action" id="clearChat" title="Clear current conversation">＋ <span>New</span></button>
-      </header>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Coltify AI home">
+      <span class="brand-mark">C</span>
+      <span>COLTIFY<span class="brand-ai"> AI</span></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#faq">FAQ</a>
+      <button class="nav-chat" type="button" data-open-chat>Open chat <span aria-hidden="true">↗</span></button>
+    </nav>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
 
-      <section class="conversation" id="conversation">
-        <div class="welcome" id="welcome">
-          <div class="welcome-mark">C</div>
-          <div class="welcome-eyebrow">YOUR AI WORKSPACE</div>
-          <h1>What can I help<br><span>you figure out?</span></h1>
-          <p>Ask a question, explore an idea, or work through something step by step.</p>
-          <div class="prompt-grid">
-            <button class="prompt-card" data-prompt="Explain a tricky topic in simple terms."><span>✧</span><strong>Explain something</strong><small>Make a hard topic easier to understand</small></button>
-            <button class="prompt-card" data-prompt="Help me brainstorm ideas for a project."><span>✳</span><strong>Brainstorm ideas</strong><small>Explore possibilities and get unstuck</small></button>
-            <button class="prompt-card" data-prompt="Help me write a clear, polished message."><span>↗</span><strong>Write something</strong><small>Turn rough thoughts into clear writing</small></button>
-            <button class="prompt-card" data-prompt="Help me plan a project from beginning to end."><span>▦</span><strong>Plan a project</strong><small>Break a big goal into smaller steps</small></button>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> YOUR AI, RIGHT WHERE YOU NEED IT</div>
+        <h1>A smarter way<br>to use your <span>browser.</span></h1>
+        <p class="hero-description">Meet Coltify AI — a handy browser assistant designed to help you understand pages, capture what matters, and get answers without losing your flow.</p>
+        <div class="hero-actions">
+          <button class="button button-primary" type="button" data-open-chat>Open Coltify <span aria-hidden="true">→</span></button>
+          <a class="button button-secondary" href="#features">Discover features</a>
+        </div>
+        <div class="hero-note"><span class="note-dot"></span> Built for a smoother browsing experience</div>
+      </div>
+
+      <div class="product-scene" aria-label="Illustration of the Coltify AI browser assistant">
+        <div class="orbit orbit-a"></div>
+        <div class="orbit orbit-b"></div>
+        <div class="browser-card">
+          <div class="browser-top">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <div class="address-bar"><span>⌕</span> your-workspace.com</div>
+            <div class="browser-menu">•••</div>
+          </div>
+          <div class="browser-content">
+            <div class="fake-sidebar"><b></b><i></i><i></i><i></i></div>
+            <div class="fake-page">
+              <div class="fake-label">YOUR WORKSPACE</div>
+              <div class="fake-heading"></div>
+              <div class="fake-heading short"></div>
+              <div class="fake-line"></div><div class="fake-line"></div><div class="fake-line small"></div>
+              <div class="fake-panel"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="assistant-card">
+            <div class="assistant-head">
+              <div class="assistant-icon">C</div>
+              <div><strong>Coltify AI</strong><small>Ready when you are</small></div>
+              <span class="online-dot"></span>
+            </div>
+            <div class="assistant-message">Hey! What would you like to know about this page?</div>
+            <div class="assistant-input">Ask Coltify anything... <span>↑</span></div>
           </div>
         </div>
-        <div class="messages" id="messages" aria-live="polite"></div>
-      </section>
-
-      <div class="composer-wrap">
-        <div class="connection-note" id="connectionNote"><span>ⓘ</span> Chat interface ready. Connect an AI service in Settings to get live AI responses.</div>
-        <form class="composer" id="chatForm">
-          <textarea id="messageInput" rows="1" placeholder="Message Coltify..." aria-label="Message Coltify"></textarea>
-          <div class="composer-bottom"><span class="composer-hint">Coltify can make mistakes. Check important information.</span><button class="send-button" id="sendButton" type="submit" aria-label="Send message">↑</button></div>
-        </form>
-        <div class="powered-note">A focused space for your thoughts and ideas</div>
+        <div class="float-chip chip-top"><span>✦</span> Quick answers</div>
+        <div class="float-chip chip-bottom"><span>◉</span> Browser assistant</div>
       </div>
-    </main>
-  </div>
-
-  <div class="modal-backdrop" id="settingsModal" hidden>
-    <section class="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
-      <div class="modal-heading"><div><span class="welcome-eyebrow">PREFERENCES</span><h2 id="settingsTitle">Settings</h2></div><button class="icon-button" id="closeSettings" aria-label="Close settings">×</button></div>
-      <label class="setting-label" for="apiEndpoint">AI service endpoint</label>
-      <input id="apiEndpoint" class="setting-input" type="url" placeholder="https://your-server.example/api/chat">
-      <p class="setting-help">Enter the URL of your own secure AI backend. Do not paste a private API key into this public website.</p>
-      <div class="settings-warning"><strong>Not connected yet</strong><br>This static GitHub Pages site saves chats in this browser. Live AI replies need a backend endpoint that accepts POST requests with a JSON body containing a <code>messages</code> array and returns <code>{"reply":"..."}</code>.</div>
-      <button class="button-primary save-settings" id="saveSettings">Save settings</button>
     </section>
-  </div>
-  <div class="toast" id="toast" role="status"></div>
+
+    <section class="trust-strip">
+      <span>LESS TAB SWITCHING</span><b>✳</b><span>MORE FOCUS</span><b>✳</b><span>YOUR FLOW, UNINTERRUPTED</span>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-heading">
+        <div class="eyebrow">WHAT COLTIFY CAN DO</div>
+        <h2>Helpful tools. <span>One place.</span></h2>
+        <p>Keep useful AI assistance close while you browse, learn, and explore.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">✦</div>
+          <h3>Ask anything</h3>
+          <p>Get clear, practical answers from a compact assistant right inside your browser.</p>
+          <span class="card-number">01 / ASK</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">▣</div>
+          <h3>Capture a page</h3>
+          <p>Select a region of your screen and ask Coltify to help you understand what you captured.</p>
+          <span class="card-number">02 / CAPTURE</span>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">⌘</div>
+          <h3>Stay in your flow</h3>
+          <p>Keep your assistant nearby, move it where you want, and hide it when you need space.</p>
+          <span class="card-number">03 / FOCUS</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="how section" id="how-it-works">
+      <div class="how-copy">
+        <div class="eyebrow">SIMPLE BY DESIGN</div>
+        <h2>From question<br>to <span>clear answer.</span></h2>
+        <p>Coltify is designed to make browser-based help feel straightforward. Open the assistant, ask your question, or capture a page area to give it more context.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><span>01</span><div><h3>Open Coltify</h3><p>Bring up the floating assistant when you need it.</p></div><b>↗</b></div>
+        <div class="step"><span>02</span><div><h3>Ask or capture</h3><p>Type a question or select a region of the page.</p></div><b>↗</b></div>
+        <div class="step"><span>03</span><div><h3>Keep moving</h3><p>Use the answer and get back to what you were doing.</p></div><b>↗</b></div>
+      </div>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="section-heading">
+        <div class="eyebrow">A FEW QUICK ANSWERS</div>
+        <h2>Good to <span>know.</span></h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>What is Coltify AI?</summary>
+          <p>Coltify AI is a browser assistant concept designed to make it easier to ask questions and get help while browsing.</p>
+        </details>
+        <details>
+          <summary>Is the Chrome extension publicly available?</summary>
+          <p>The extension is still being prepared. A public download link can be added here once it is published.</p>
+        </details>
+        <details>
+          <summary>Does this website change my extension?</summary>
+          <p>No. This is a separate landing page for Coltify AI. It does not modify or install the browser extension.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="get-started" id="get-started">
+      <div class="cta-glow"></div>
+      <div class="eyebrow"><span class="pulse"></span> READY WHEN YOU ARE</div>
+      <h2>Make room for<br><span>better questions.</span></h2>
+      <p>Coltify AI is being built to make your browser a more helpful place.</p>
+      <button class="button button-primary" type="button" data-open-chat>Start a chat <span aria-hidden="true">→</span></button>
+      <small>Start a conversation with Coltify AI.</small>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#"><span class="brand-mark">C</span><span>COLTIFY<span class="brand-ai"> AI</span></span></a>
+    <span>© <span id="year"></span> Coltify AI. Built for your browser.</span>
+    <a href="#faq">FAQ</a>
+    <a href="#top" id="back-top">Back to top ↑</a>
+  </footer>
+
+
+  <section class="chat-overlay" id="chatOverlay" aria-hidden="true">
+    <div class="chat-window" role="dialog" aria-modal="true" aria-labelledby="chatTitle">
+      <aside class="chat-sidebar">
+        <div class="chat-sidebar-top"><span class="chat-brand-mark">C</span><strong>COLTIFY<span> AI</span></strong><button class="chat-close mobile-chat-close" type="button" data-close-chat aria-label="Close chat">×</button></div>
+        <button class="chat-new" id="newChatButton" type="button">＋ New chat</button>
+        <div class="chat-history-label">YOUR CHATS</div>
+        <div class="chat-history" id="chatHistory"></div>
+        <div class="chat-sidebar-foot">Conversations are saved in this browser.</div>
+      </aside>
+      <main class="chat-main">
+        <header class="chat-topbar"><div><span class="chat-live-dot"></span><strong id="chatTitle">New chat</strong></div><button class="chat-close" type="button" data-close-chat aria-label="Close chat">×</button></header>
+        <div class="chat-messages" id="chatMessages"><div class="chat-welcome" id="chatWelcome"><div class="chat-welcome-mark">C</div><h2>What can I help you <span>figure out?</span></h2><p>Start a conversation. Your chats will be saved here for next time.</p></div></div>
+        <form class="chat-composer" id="chatForm"><textarea id="chatInput" rows="1" placeholder="Message Coltify..." aria-label="Message Coltify"></textarea><div class="chat-composer-bottom"><span>Live AI replies aren't connected yet.</span><button type="submit" aria-label="Save message">↑</button></div></form>
+      </main>
+    </div>
+  </section>
+
   <script src="script.js"></script>
 </body>
 </html>
