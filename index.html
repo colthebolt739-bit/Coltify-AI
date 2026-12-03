@@ -25,7 +25,7 @@
       <a href="#features">Features</a>
       <a href="#how-it-works">How it works</a>
       <a href="#faq">FAQ</a>
-      <button class="nav-chat" type="button" data-open-chat>Open chat <span aria-hidden="true">↗</span></button>
+      <a class="nav-cta" href="chat.html">Open chat <span aria-hidden="true">↗</span></a>
     </nav>
     <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
   </header>
@@ -37,7 +37,7 @@
         <h1>A smarter way<br>to use your <span>browser.</span></h1>
         <p class="hero-description">Meet Coltify AI — a handy browser assistant designed to help you understand pages, capture what matters, and get answers without losing your flow.</p>
         <div class="hero-actions">
-          <button class="button button-primary" type="button" data-open-chat>Open Coltify <span aria-hidden="true">→</span></button>
+          <a class="button button-primary" href="chat.html">Open Coltify <span aria-hidden="true">→</span></a>
           <a class="button button-secondary" href="#features">Discover features</a>
         </div>
         <div class="hero-note"><span class="note-dot"></span> Built for a smoother browsing experience</div>
@@ -148,8 +148,8 @@
       <div class="eyebrow"><span class="pulse"></span> READY WHEN YOU ARE</div>
       <h2>Make room for<br><span>better questions.</span></h2>
       <p>Coltify AI is being built to make your browser a more helpful place.</p>
-      <button class="button button-primary" type="button" data-open-chat>Start a chat <span aria-hidden="true">→</span></button>
-      <small>Start a conversation with Coltify AI.</small>
+      <a class="button button-primary" href="chat.html">Start a chat <span aria-hidden="true">→</span></a>
+      <small>Public extension download link coming after release.</small>
     </section>
   </main>
 
@@ -159,24 +159,6 @@
     <a href="#faq">FAQ</a>
     <a href="#top" id="back-top">Back to top ↑</a>
   </footer>
-
-
-  <section class="chat-overlay" id="chatOverlay" aria-hidden="true">
-    <div class="chat-window" role="dialog" aria-modal="true" aria-labelledby="chatTitle">
-      <aside class="chat-sidebar">
-        <div class="chat-sidebar-top"><span class="chat-brand-mark">C</span><strong>COLTIFY<span> AI</span></strong><button class="chat-close mobile-chat-close" type="button" data-close-chat aria-label="Close chat">×</button></div>
-        <button class="chat-new" id="newChatButton" type="button">＋ New chat</button>
-        <div class="chat-history-label">YOUR CHATS</div>
-        <div class="chat-history" id="chatHistory"></div>
-        <div class="chat-sidebar-foot">Conversations are saved in this browser.</div>
-      </aside>
-      <main class="chat-main">
-        <header class="chat-topbar"><div><span class="chat-live-dot"></span><strong id="chatTitle">New chat</strong></div><button class="chat-close" type="button" data-close-chat aria-label="Close chat">×</button></header>
-        <div class="chat-messages" id="chatMessages"><div class="chat-welcome" id="chatWelcome"><div class="chat-welcome-mark">C</div><h2>What can I help you <span>figure out?</span></h2><p>Start a conversation. Your chats will be saved here for next time.</p></div></div>
-        <form class="chat-composer" id="chatForm"><textarea id="chatInput" rows="1" placeholder="Message Coltify..." aria-label="Message Coltify"></textarea><div class="chat-composer-bottom"><span>Live AI replies aren't connected yet.</span><button type="submit" aria-label="Save message">↑</button></div></form>
-      </main>
-    </div>
-  </section>
 
   <script src="script.js"></script>
 </body>

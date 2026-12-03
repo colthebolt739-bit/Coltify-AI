@@ -1,32 +1,11 @@
-# Coltify AI Website
+COLTIFY AI WEBSITE
 
-A simple static landing page made with HTML, CSS, and JavaScript.
+This package combines both designs as requested:
+- index.html: the original Coltify AI landing page and styling.
+- chat.html: the full-screen AI workspace with sidebar and chat history.
 
-## Preview on your computer
+Upload ALL files in this folder to the ROOT of your existing Coltify-AI GitHub repository, replacing files with matching names. Do not upload the containing folder itself.
 
-1. Extract the ZIP.
-2. Open the `coltify-website` folder.
-3. Double-click `index.html`.
+The landing-page Open Chat / primary buttons open chat.html. The Home link in the workspace returns to index.html. The workspace saves conversations in the current browser using localStorage.
 
-## Put it on the internet with GitHub Pages
-
-You can publish this folder for free using GitHub Pages.
-
-1. Sign in to GitHub and create a **new public repository** named `coltify-ai`.
-2. Open the new repository and choose **Add file → Upload files**.
-3. Open the extracted `coltify-website` folder on your computer.
-4. Upload the contents of that folder (`index.html`, `style.css`, `script.js`, and `favicon.svg`). Upload the files themselves, not an extra enclosing folder.
-5. Choose **Commit changes**.
-6. In the repository, open **Settings → Pages**.
-7. Under **Build and deployment**, choose **Deploy from a branch**.
-8. Choose branch **main** and folder **/(root)**, then press **Save**.
-9. Wait a few minutes. GitHub Pages will show your public website address on the Pages screen. It will look like:
-   `https://YOUR-GITHUB-USERNAME.github.io/coltify-ai/`
-
-If you change the website later, upload the updated files and commit the changes again.
-
-## Before sharing it
-
-- Replace the placeholder download message after the Chrome extension has a real public download page.
-- Check the page on both desktop and mobile.
-- Do not put private API keys or passwords in website files.
+Live AI responses require a secure AI backend. Without one, the workspace clearly explains that messages are saved locally and does not fake AI answers.
